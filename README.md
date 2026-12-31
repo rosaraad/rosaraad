@@ -94,32 +94,6 @@ I'm Rosa, an AI researcher and developer interested in building intelligent syst
 
 More projects: [GitHub Repositories](https://github.com/rosaraad?tab=repositories)
 
----
-
-## 🎓 Education & Research
-
-**M.Sc. in Artificial Intelligence**  
-Razi University · 2024 – Present
-
-**B.Sc. in Computer Engineering**  
-Razi University · 2020 – 2023
-
-- Ranked 1st among 70 students in Computer Engineering
-- Presented research at BAIC 2026:
-  *Clinical Question Answering from Electronic Health Records via NLI-Based Verification*
-
----
-
-## 📚 Teaching
-
-- 50+ group classes delivered
-- 100+ private students taught
-- Teaching students aged 7–50
-
-**Topics:** Python, Machine Learning, Deep Learning, AI Tools, Data Visualization and Project-Based Development.
-
----
-
 ## 📊 GitHub Overview
 
 <div align="center">
