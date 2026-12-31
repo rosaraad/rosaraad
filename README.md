@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:30204F,100:C77DCE&height=230&section=header&text=Rosa%20Adibrad&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%7C%20ML%20Engineer%20%7C%20Developer&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:30204F,100:C77DCE&height=230&section=header&text=Rosa%20Raad&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%7C%20ML%20Engineer%20%7C%20Developer&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems;Exploring+LLMs+%26+Medical+AI;Turning+Research+Into+Real+Applications" />
 
