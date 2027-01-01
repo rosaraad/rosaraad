@@ -1,13 +1,7 @@
 
 <div align="center">
 
-<<<<<<< HEAD
-<img src="./profile/header.png" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;From+Research+to+Real-World+Solutions" />
-=======
 <img src="./profile/header.svg" width="100%" alt="Rosa Raad - AI Researcher"/>
->>>>>>> 4834153 (animations updated)
 
 </div>
 
@@ -84,11 +78,8 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
 </p>
 
-<<<<<<< HEAD
-=======
 ---
 
->>>>>>> 4834153 (animations updated)
 ## GitHub Analytics
 
 <div align="center">
@@ -101,11 +92,8 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 </div>
 
-<<<<<<< HEAD
-=======
 ---
 
->>>>>>> 4834153 (animations updated)
 ## Connect With Me
 
 <div align="center">
@@ -114,14 +102,6 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-674B8C?style=for-the-badge)](https://www.linkedin.com/in/rosa-raad/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-805A9E?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=djSoOZ0AAAAJ)
 [![Email](https://img.shields.io/badge/Email-9B72CF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosa.a.raad@gmail.com)
-<<<<<<< HEAD
-
-<br/>
-
-<img src="./profile/footer.png" width="100%"/>
-
-<sub>Thanks for stopping by. Have a lovely day! 🌸</sub>
-=======
 
 </div>
 
@@ -130,6 +110,5 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <div align="center">
 
 <img src="./profile/footer.svg" width="100%" alt="Thanks for stopping by"/>
->>>>>>> 4834153 (animations updated)
 
 </div>
