@@ -88,16 +88,27 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 ## GitHub Analytics
 
 
+
 <div align="center">
 
-<p>
-  <img width="49%" height="180" src="./profile/stats.svg" />
-  <img width="49%" height="180" src="./profile/top-langs.svg" />
-</p>
-
-<img width="98%" src="https://streak-stats.demolab.com?user=rosaraad&hide_border=true&background=0B1020&ring=C77DCE&fire=E8A0BF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<table>
+<tr>
+<td width="50%">
+<img src="./profile/stats.svg" width="100%" height="200" />
+</td>
+<td width="50%">
+<img src="./profile/top-langs.svg" width="100%" height="200" />
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<img src="https://streak-stats.demolab.com?user=rosaraad&hide_border=true&background=0B1020&ring=C77DCE&fire=E8A0BF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" />
+</td>
+</tr>
+</table>
 
 </div>
+
 
 
 ## Connect With Me
