@@ -5,6 +5,17 @@
 
 </div>
 
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-30204F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rosaraad)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-674B8C?style=for-the-badge)](https://www.linkedin.com/in/rosa-raad/)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-805A9E?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=djSoOZ0AAAAJ)
+[![Email](https://img.shields.io/badge/Email-9B72CF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosa.a.raad@gmail.com)
+
+</div>
+
+<br/>
+
 ---
 
 ## About Me
@@ -91,21 +102,6 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <img src="https://streak-stats.demolab.com?user=rosaraad&hide_border=true&background=0B1020&ring=C77DCE&fire=E8A0BF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" alt="GitHub Streak" />
 
 </div>
-
----
-
-## Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-30204F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rosaraad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-674B8C?style=for-the-badge)](https://www.linkedin.com/in/rosa-raad/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-805A9E?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=djSoOZ0AAAAJ)
-[![Email](https://img.shields.io/badge/Email-9B72CF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosa.a.raad@gmail.com)
-
-</div>
-
-<br/>
 
 <div align="center">
 
