@@ -70,8 +70,7 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
-<img src="https://img.shields.io/badge/Hugging_Face_Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face"/>
 </p>
 
 ---
