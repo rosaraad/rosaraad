@@ -1,0 +1,99 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1024" height="390"
+     viewBox="0 0 1024 390">
+
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#080D35" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#111044" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="typingClip">
+      <rect x="275" y="150" width="0" height="90">
+        <animate attributeName="width"
+                 values="0;470;470;0;0"
+                 keyTimes="0;0.45;0.70;0.95;1"
+                 dur="6s"
+                 repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Your original uploaded background -->
+  <image x="0" y="0"
+         width="1024" height="1536"
+         xlink:href="room-background.png"
+         preserveAspectRatio="none"/>
+
+  <!-- Cover the original static title -->
+  <rect x="245" y="140"
+        width="535" height="205"
+        rx="10"
+        fill="url(#panel)"
+        stroke="#5549D8"
+        stroke-width="4"/>
+
+  <path d="M270 150 H755"
+        stroke="#40CFFF"
+        stroke-width="2"/>
+
+  <!-- Animated name -->
+  <text x="512" y="225"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="65"
+        font-weight="bold"
+        fill="#EAF5FF"
+        filter="url(#glow)"
+        clip-path="url(#typingClip)">
+    Rosa Raad
+  </text>
+
+  <!-- Blinking cursor -->
+  <rect x="280" y="170"
+        width="4" height="65"
+        fill="#69E5FF">
+    <animate attributeName="x"
+             values="280;745;745;280;280"
+             keyTimes="0;0.45;0.70;0.95;1"
+             dur="6s"
+             repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+             values="1;1;0;1;1"
+             dur="0.8s"
+             repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Job title -->
+  <text x="512" y="278"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="25"
+        font-weight="bold"
+        fill="#75D9FF">
+    AI Researcher | ML Engineer
+  </text>
+
+  <path d="M330 295 H694"
+        stroke="#5366D8"
+        stroke-width="2"/>
+
+  <text x="512" y="322"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="16"
+        fill="#C6D8FF">
+    Building Intelligent AI Applications
+  </text>
+
+</svg>
