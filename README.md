@@ -57,19 +57,6 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square"/>
 </p>
 
-### LLMs, NLP & Retrieval
-
-<p>
-<img src="https://img.shields.io/badge/LLM_Integration-102A43?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-123B5D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-164E78?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Fine--Tuning-1D527A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-245E91?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Sentence_Transformers-315FA8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BM25-4657A5?style=for-the-badge"/>
-</p>
-
-
 ### Backend, APIs & Data
 
 <p>
