@@ -36,15 +36,15 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 ---
 
-## ⚡ Technical Skills
+## Technical Skills
 
-### 💻 Programming & Software Development
+### Programming & Software Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,react" />
 </p>
 
-### 🤖 Artificial Intelligence & Deep Learning
+### Artificial Intelligence & Deep Learning
 
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
@@ -54,7 +54,7 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square"/>
 </p>
 
-### 🧠 LLMs, NLP & Retrieval
+### LLMs, NLP & Retrieval
 
 <p>
 <img src="https://img.shields.io/badge/LLM_Integration-30204F?style=for-the-badge"/>
@@ -66,7 +66,7 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <img src="https://img.shields.io/badge/BM25-C77DCE?style=for-the-badge"/>
 </p>
 
-### ⚙️ Backend, APIs & Data
+### Backend, APIs & Data
 
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite" />
@@ -77,7 +77,7 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy"/>
 </p>
 
-### 🧰 Tools & Workflow
+### Tools & Workflow
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
@@ -85,7 +85,7 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
 </p>
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -99,7 +99,7 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 ---
 
-## 💌 Connect With Me
+## Connect With Me
 
 <div align="center">
 
