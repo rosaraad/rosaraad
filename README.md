@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,40:211638,75:593B75,100:C77DCE&height=240&section=header&text=Rosa%20Adibrad&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%7C%20ML%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,40:211638,75:593B75,100:C77DCE&height=240&section=header&text=Rosa%20Raad&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%7C%20ML%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;Exploring+LLMs+%2C+RAG+%26+Medical+AI;From+Research+to+Real-World+Solutions" />
 
@@ -14,21 +14,13 @@
 
 ---
 
-## 🌸 About Me
+## About Me
 
-I'm **Rosa Adibrad**, an AI researcher and developer with a strong interest in Large Language Models, Natural Language Processing, and intelligent application development.
+I'm an AI researcher and developer with a strong interest in Large Language Models, Natural Language Processing, and intelligent application development.
 
 Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap between AI research and practical software engineering.
 
-- 🎓 M.Sc. in Artificial Intelligence at Razi University
-- 🧠 Focused on LLMs, RAG, NLP, and Medical AI
-- 🔬 Interested in reliable, evidence-grounded AI systems
-- 💻 Building AI-powered applications, APIs, and intelligent solutions
-- 📚 AI & Programming Instructor
-
----
-
-## 🌙 Research Interests
+## Research Interests
 
 <div align="center">
 
@@ -120,6 +112,6 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77DCE,50:593B75,100:0B1020&height=130&section=footer" width="100%"/>
 
-<sub>🌸 Thanks for stopping by. Keep learning, keep creating. 🌸</sub>
+<sub>Thanks for stopping by. Have a lovely day! 🌸</sub>
 
 </div>
