@@ -14,10 +14,6 @@
 
 </div>
 
-<br/>
-
----
-
 ## About Me
 
 I'm an AI researcher and developer with a strong interest in intelligent application development.
