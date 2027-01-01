@@ -4,14 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;Exploring+LLMs+%2C+RAG+%26+Medical+AI;From+Research+to+Real-World+Solutions" />
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-30204F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rosaraad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-674B8C?style=for-the-badge)](https://www.linkedin.com/in/rosa-raad/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-805A9E?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=djSoOZ0AAAAJ)
-[![Email](https://img.shields.io/badge/Email-9B72CF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosa.a.raad@gmail.com)
-
-
 </div>
 
 ---
