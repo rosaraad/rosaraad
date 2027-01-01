@@ -101,10 +101,10 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rosaraad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C77DCE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rosa-raad/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-E8A0BF?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=djSoOZ0AAAAJ)
-[![Email](https://img.shields.io/badge/Email-F4A7C5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosa.a.raad@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-C8B6E2?style=for-the-badge&logo=github&logoColor=393044)](https://github.com/rosaraad)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F2C6D8?style=for-the-badge&logo=linkedin&logoColor=593D50)](https://www.linkedin.com/in/rosa-raad/)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-C8B6E2?style=for-the-badge&logo=google-scholar&logoColor=393044)](https://scholar.google.com/citations?user=djSoOZ0AAAAJ)
+[![Email](https://img.shields.io/badge/Email-F2C6D8?style=for-the-badge&logo=gmail&logoColor=593D50)](mailto:rosa.a.raad@gmail.com)
 
 <br/>
 
