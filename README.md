@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,40:211638,75:593B75,100:C77DCE&height=240&section=header&text=Rosa%20Raad&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Researcher%20%7C%20ML%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;Exploring+LLMs+%2C+RAG+%26+Medical+AI;From+Research+to+Real-World+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Applications;From+Research+to+Real-World+Solutions" />
 
 </div>
 
