@@ -1,0 +1,145 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="230"
+     viewBox="0 0 1200 230">
+
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#111a3a"/>
+      <stop offset="1" stop-color="#080c20"/>
+    </linearGradient>
+
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#19264a"/>
+      <stop offset="1" stop-color="#101832"/>
+    </linearGradient>
+
+    <linearGradient id="accent">
+      <stop stop-color="#478cff"/>
+      <stop offset=".5" stop-color="#a56bff"/>
+      <stop offset="1" stop-color="#43d9ff"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="textArea">
+      <rect x="250" y="65" width="700" height="85"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="230" fill="url(#background)"/>
+
+  <!-- Stars -->
+  <g fill="#78aaff" opacity=".8">
+    <circle cx="80" cy="35" r="2"/>
+    <circle cx="180" cy="65" r="2"/>
+    <circle cx="330" cy="25" r="2"/>
+    <circle cx="880" cy="35" r="2"/>
+    <circle cx="1050" cy="55" r="2"/>
+    <circle cx="1140" cy="25" r="2"/>
+  </g>
+
+  <!-- City skyline -->
+  <g fill="#111e43" stroke="#293d72" stroke-width="2">
+    <rect x="0" y="125" width="100" height="105"/>
+    <rect x="100" y="90" width="95" height="140"/>
+    <rect x="195" y="145" width="75" height="85"/>
+
+    <rect x="920" y="120" width="80" height="110"/>
+    <rect x="1000" y="75" width="100" height="155"/>
+    <rect x="1100" y="115" width="100" height="115"/>
+  </g>
+
+  <!-- Building lights -->
+  <g fill="#4778d5" opacity=".8">
+    <path d="
+      M20 145h9v9h-9z M50 170h9v9h-9z
+      M120 110h9v9h-9z M150 135h9v9h-9z
+      M170 180h9v9h-9z M940 140h9v9h-9z
+      M970 170h9v9h-9z M1030 95h9v9h-9z
+      M1060 125h9v9h-9z M1130 145h9v9h-9z
+      M1160 180h9v9h-9z"/>
+  </g>
+
+  <!-- Ground -->
+  <path d="M0 205 H1200"
+        stroke="#3b5da0" stroke-width="2"/>
+
+  <!-- Main message panel -->
+  <rect x="235" y="48" width="730" height="105"
+        rx="12"
+        fill="url(#panel)"
+        stroke="#425b9b"
+        stroke-width="2"/>
+
+  <rect x="235" y="48" width="730" height="105"
+        rx="12"
+        fill="none"
+        stroke="url(#accent)"
+        stroke-width="2"
+        opacity=".8"
+        filter="url(#glow)"/>
+
+  <!-- Terminal indicator -->
+  <circle cx="260" cy="69" r="5" fill="#ff647c"/>
+  <circle cx="278" cy="69" r="5" fill="#eabf64"/>
+  <circle cx="296" cy="69" r="5" fill="#56d69a"/>
+
+  <text x="600" y="72"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="12"
+        letter-spacing="3"
+        fill="#819acb">
+    SESSION COMPLETE
+  </text>
+
+  <!-- Animated message -->
+  <g clip-path="url(#textArea)">
+    <text x="600" y="115"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="25"
+          font-weight="bold"
+          fill="#e8f2ff">
+
+      Thanks for stopping by. Have a lovely day!
+
+      <animate attributeName="opacity"
+               values="0;1;1;1"
+               keyTimes="0;0.2;0.8;1"
+               dur="5s"
+               repeatCount="indefinite"/>
+    </text>
+
+    <!-- Moving cursor -->
+    <rect x="930" y="94" width="3" height="27"
+          fill="#59d7ff" filter="url(#glow)">
+      <animate attributeName="opacity"
+               values="1;0;1"
+               dur="0.8s"
+               repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Bottom neon line -->
+  <rect x="350" y="174" width="500" height="2"
+        fill="#304777"/>
+
+  <rect x="350" y="174" width="80" height="2"
+        fill="#5ed5ff"
+        filter="url(#glow)">
+    <animate attributeName="x"
+             values="350;770;350"
+             dur="5s"
+             repeatCount="indefinite"/>
+  </rect>
+
+</svg>

@@ -1,0 +1,181 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="420"
+     viewBox="0 0 1200 420">
+
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#10152e"/>
+      <stop offset="1" stop-color="#080b1b"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#101b3c" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#080e29" stop-opacity=".92"/>
+    </linearGradient>
+
+    <linearGradient id="neon" x2="1">
+      <stop stop-color="#478cff"/>
+      <stop offset=".5" stop-color="#a56bff"/>
+      <stop offset="1" stop-color="#42d9ff"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Fixed background -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+
+  <!-- Night window -->
+  <rect x="300" y="25" width="650" height="245"
+        fill="#101d4b" stroke="#293b78" stroke-width="8"/>
+
+  <path d="M625 25 V270 M300 145 H950"
+        stroke="#293b78" stroke-width="7"/>
+
+  <!-- Moon -->
+  <circle cx="850" cy="85" r="28" fill="#d9eaff"/>
+
+  <!-- City skyline -->
+  <g fill="#17265b">
+    <rect x="330" y="125" width="65" height="145"/>
+    <rect x="410" y="90" width="90" height="180"/>
+    <rect x="520" y="145" width="75" height="125"/>
+    <rect x="650" y="115" width="90" height="155"/>
+    <rect x="760" y="150" width="60" height="120"/>
+    <rect x="840" y="125" width="90" height="145"/>
+  </g>
+
+  <!-- City lights -->
+  <g fill="#6c9dff" opacity=".8">
+    <path d="M350 150h8v8h-8z M350 180h8v8h-8z
+             M430 120h8v8h-8z M460 155h8v8h-8z
+             M540 170h8v8h-8z M680 140h8v8h-8z
+             M710 180h8v8h-8z M870 150h8v8h-8z"/>
+  </g>
+
+  <!-- Bookshelf -->
+  <rect x="25" y="35" width="200" height="245"
+        fill="#111a3b" stroke="#34477e" stroke-width="5"/>
+
+  <path d="M25 120 H225 M25 205 H225"
+        stroke="#34477e" stroke-width="7"/>
+
+  <g>
+    <rect x="45" y="55" width="18" height="60" fill="#4262a8"/>
+    <rect x="70" y="65" width="22" height="50" fill="#9a63d8"/>
+    <rect x="100" y="48" width="18" height="67" fill="#315c94"/>
+    <rect x="130" y="58" width="25" height="57" fill="#7e68bd"/>
+
+    <rect x="48" y="140" width="20" height="60" fill="#a45b9e"/>
+    <rect x="78" y="150" width="25" height="50" fill="#4262a8"/>
+    <rect x="115" y="135" width="20" height="65" fill="#527db5"/>
+    <rect x="145" y="145" width="24" height="55" fill="#9a63d8"/>
+  </g>
+
+  <!-- Desk -->
+  <rect x="0" y="310" width="1200" height="18" fill="#29375e"/>
+  <rect x="0" y="328" width="1200" height="92" fill="#10182e"/>
+
+  <!-- Monitor -->
+  <rect x="70" y="225" width="230" height="115"
+        rx="8" fill="#080d20" stroke="#4b64a4" stroke-width="5"/>
+
+  <g fill="#4d9dff" opacity=".9">
+    <rect x="90" y="245" width="100" height="5"/>
+    <rect x="90" y="263" width="160" height="4"/>
+    <rect x="90" y="280" width="125" height="4"/>
+    <rect x="90" y="297" width="150" height="4"/>
+  </g>
+
+  <path d="M185 340 V365 H260"
+        stroke="#52658f" stroke-width="9" fill="none"/>
+
+  <!-- Keyboard -->
+  <rect x="400" y="355" width="340" height="30"
+        rx="8" fill="#202c4c" stroke="#536ca3" stroke-width="3"/>
+
+  <g fill="#6b8cce">
+    <rect x="420" y="363" width="20" height="6"/>
+    <rect x="450" y="363" width="20" height="6"/>
+    <rect x="480" y="363" width="20" height="6"/>
+    <rect x="510" y="363" width="20" height="6"/>
+    <rect x="540" y="363" width="20" height="6"/>
+    <rect x="570" y="363" width="20" height="6"/>
+    <rect x="600" y="363" width="20" height="6"/>
+    <rect x="630" y="363" width="20" height="6"/>
+  </g>
+
+  <!-- Desk lamp -->
+  <path d="M1050 310 L1090 180 L1140 180"
+        stroke="#8c9bc8" stroke-width="8" fill="none"/>
+
+  <path d="M1110 170 L1160 170 L1145 130 L1125 130Z"
+        fill="#7586bb"/>
+
+  <!-- Desk plant -->
+  <g fill="#397f75">
+    <path d="M1080 310 Q1040 250 1060 230 Q1090 250 1080 310"/>
+    <path d="M1080 310 Q1110 235 1140 245 Q1130 280 1080 310"/>
+  </g>
+
+  <!-- Floating title panel -->
+  <rect x="320" y="105" width="560" height="175"
+        rx="16" fill="url(#glass)"
+        stroke="#465b9e" stroke-width="2"/>
+
+  <rect x="320" y="105" width="560" height="175"
+        rx="16" fill="none"
+        stroke="url(#neon)" stroke-width="2"
+        opacity=".8" filter="url(#glow)"/>
+
+  <!-- Animated name -->
+  <text x="600" y="185"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="54"
+        font-weight="bold"
+        fill="#edf4ff">
+
+    Rosa Raad
+
+    <animate attributeName="opacity"
+             values="0;1;1;1"
+             keyTimes="0;0.3;0.7;1"
+             dur="5s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="225"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="21"
+        fill="#75d9ff">
+
+    AI Researcher | ML Engineer
+
+    <animate attributeName="opacity"
+             values="0;1;1;1"
+             keyTimes="0;0.3;0.7;1"
+             dur="5s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <!-- Animated underline -->
+  <rect x="410" y="245" width="0" height="3"
+        fill="#65caff" filter="url(#glow)">
+    <animate attributeName="width"
+             values="0;380;380"
+             keyTimes="0;0.6;1"
+             dur="5s"
+             repeatCount="indefinite"/>
+  </rect>
+
+</svg>
