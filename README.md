@@ -60,14 +60,15 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 ### LLMs, NLP & Retrieval
 
 <p>
-<img src="https://img.shields.io/badge/LLM_Integration-30204F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-403267?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-51417F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Fine--Tuning-674B8C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-76599E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Sentence_Transformers-896CB0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BM25-9B72CF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Integration-102A43?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-123B5D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-164E78?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Fine--Tuning-1D527A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FAISS-245E91?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Sentence_Transformers-315FA8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BM25-4657A5?style=for-the-badge"/>
 </p>
+
 
 ### Backend, APIs & Data
 
