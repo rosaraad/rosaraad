@@ -36,6 +36,35 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.PROFILE_README_STATS_TOKEN }}
 
+      - name: Normalize SVG Heights
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          files = ["profile/stats.svg", "profile/top-langs.svg"]
+          ET.register_namespace("", "http://www.w3.org/2000/svg")
+
+          roots = [ET.parse(file).getroot() for file in files]
+
+          dimensions = []
+          for root in roots:
+              x, y, width, height = map(float, root.attrib["viewBox"].split())
+              dimensions.append((x, y, width, height))
+
+          target_height = max(item[3] for item in dimensions)
+
+          for file, root, (x, y, width, height) in zip(files, roots, dimensions):
+              root.set("viewBox", f"{x:g} {y:g} {width:g} {target_height:g}")
+              root.set("height", f"{target_height:g}")
+              ET.ElementTree(root).write(
+                  file,
+                  encoding="utf-8",
+                  xml_declaration=True
+              )
+
+          print(f"Both cards now have SVG height: {target_height}px")
+          PY
+
       - name: Commit generated cards
         run: |
           git config user.name "github-actions[bot]"
