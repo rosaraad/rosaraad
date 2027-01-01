@@ -89,7 +89,9 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rosaraad&show_icons=true&hide_border=true&bg_color=0B1020&title_color=FFFFFF&icon_color=C77DCE&text_color=FFFFFF&include_all_commits=true&rank_icon=github" />
+<img height="180" src="./profile/stats.svg" />
+
+<img height="180" src="./profile/top-langs.svg" />
 
 <img width="90%" src="https://streak-stats.demolab.com?user=rosaraad&hide_border=true&background=0B1020&ring=C77DCE&fire=E8A0BF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
