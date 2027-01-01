@@ -60,10 +60,8 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 ### Backend, APIs & Data
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite" />
-<img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=fastapi" />
 <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy"/>
 </p>
@@ -71,7 +69,7 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 ### Tools & Workflow
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
 <img src="https://img.shields.io/badge/Hugging_Face_Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
 </p>
