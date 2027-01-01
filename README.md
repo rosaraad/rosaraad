@@ -9,21 +9,21 @@
 
 ## About Me
 
-I'm an AI researcher and developer with a strong interest in Large Language Models, Natural Language Processing, and intelligent application development.
+I'm an AI researcher and developer with a strong interest in intelligent application development.
 
-Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap between AI research and practical software engineering.
+Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap between AI research and real-world software engineering.
 
 ## Research Interests
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Medical_AI-102A43?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Large_Language_Models-163A5F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Retrieval_Augmented_Generation-1D527A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Natural_Language_Processing-102A43?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Retrieval_Augmented_Generation-163A5F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Large_Language_Models-1D527A?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/Clinical_NLP-27678F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Healthcare_RAG-347FA5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Explainable_AI-5598B8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-27678F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Medical_AI-347FA5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gamification-5598B8?style=for-the-badge"/>
 
 </div>
 
