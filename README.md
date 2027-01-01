@@ -52,9 +52,9 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/Transformers-8A63D2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square"/>
-<img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square"/>
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48" alt="Hugging Face"/>
+<img src="https://cdn.simpleicons.org/openai/FFFFFF" width="48" height="48" alt="OpenAI"/>
+<img src="https://cdn.simpleicons.org/ultralytics/111F68" width="48" height="48" alt="Ultralytics"/>
 </p>
 
 ### Backend, APIs & Data
