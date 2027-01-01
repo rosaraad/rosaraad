@@ -24,7 +24,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: "username=rosaraad&show_icons=true&hide_border=true&bg_color=0B1020&title_color=FFFFFF&icon_color=C77DCE&text_color=FFFFFF&include_all_commits=true&rank_icon=github"
+          options: "username=rosaraad&card_width=495&show_icons=true&hide_border=true&bg_color=0B1020&title_color=FFFFFF&icon_color=C77DCE&text_color=FFFFFF&include_all_commits=true&rank_icon=github"
           path: profile/stats.svg
           token: ${{ secrets.PROFILE_README_STATS_TOKEN }}
 
@@ -32,7 +32,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: "username=rosaraad&layout=compact&hide_border=true&bg_color=0B1020&title_color=FFFFFF&text_color=FFFFFF&langs_count=8"
+          options: "username=rosaraad&card_width=495&layout=compact&hide_border=true&bg_color=0B1020&title_color=FFFFFF&text_color=FFFFFF&langs_count=8"
           path: profile/top-langs.svg
           token: ${{ secrets.PROFILE_README_STATS_TOKEN }}
 
