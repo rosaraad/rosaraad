@@ -18,13 +18,13 @@ Currently pursuing an M.Sc. in Artificial Intelligence, I enjoy bridging the gap
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Medical_AI-30204F?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Large_Language_Models-493267?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Retrieval_Augmented_Generation-674B8C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Medical_AI-102A43?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Large_Language_Models-163A5F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Retrieval_Augmented_Generation-1D527A?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/Biomedical_NLP-805A9E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Evidence_Grounded_QA-9B72CF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Explainable_AI-C77DCE?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Clinical_NLP-27678F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Healthcare_RAG-347FA5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Explainable_AI-5598B8?style=for-the-badge"/>
 
 </div>
 
