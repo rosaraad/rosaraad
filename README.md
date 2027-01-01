@@ -8,8 +8,9 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-30204F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rosaraad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-674B8C?style=for-the-badge)](https://www.linkedin.com/in/rosa-raad/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-674B8C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rosa-raad/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-805A9E?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=djSoOZ0AAAAJ)
+[![Website](https://img.shields.io/badge/Website-347FA5?style=for-the-badge&logo=google-chrome&logoColor=white)](https://rosaraad.github.io/)
 [![Email](https://img.shields.io/badge/Email-9B72CF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rosa.a.raad@gmail.com)
 
 </div>
